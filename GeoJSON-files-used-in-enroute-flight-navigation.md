@@ -1,5 +1,3 @@
-# GeoJSON files used in the Enroute app
-
 **Enroute** uses standard GeoJSON files to encode geographic maps containing aeronautical information. This text describes the files in more detail.
 
 There are three properties contained in every feature of the GeoJSON file:
