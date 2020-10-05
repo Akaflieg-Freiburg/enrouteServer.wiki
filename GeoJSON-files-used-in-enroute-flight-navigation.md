@@ -1,4 +1,4 @@
-**Enroute** uses standard GeoJSON files to encode geographic maps containing aeronautical information. This text describes the files in more detail.
+**Enroute** uses standard GeoJSON files to encode geographic maps containing aeronautical information. This text describes the files in more detail. A check for compliance is implemented in the class "Waypoint".
 
 There are three properties contained in every feature of the GeoJSON file:
 
@@ -158,7 +158,7 @@ Constant string "AS".
 
 ## TYP NAV: NavAids
 
-Airspaces are GeoJSON features whose the geometry is always a polygon. The airspace is described by the properties listed below.
+NavAids are GeoJSON features whose the geometry is always a point. The navaid is described by the properties listed below.
 
 #### Property: CAT - required
 
