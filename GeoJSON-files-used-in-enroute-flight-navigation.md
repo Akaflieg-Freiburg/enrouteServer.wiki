@@ -132,6 +132,8 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **DNG** - Danger area, except parachute jumping exercise zones (for these, see **PJE** below)
 
+* **NRA** - Nature reserve area
+
 * **P** - Prohibited area
 
 * **PJE** - Parachute jumping exercise zone 
