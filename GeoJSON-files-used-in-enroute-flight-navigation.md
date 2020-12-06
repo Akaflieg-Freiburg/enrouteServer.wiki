@@ -214,11 +214,25 @@ Constant string "PRC"
 
 #### Property: GAC - optional
 
-Guess if the procedure is meant for standard aircraft, or for Glider/UL/Helicopters. This is "green" for standard aircraft and "red" for the others.
+Guess if the procedure is meant for standard aircraft, or for Glider/UL/Helicopters. This is "blue" for standard aircraft and "red" for the others.
 
 #### Property: NAM - optional
 
 Name of the procedure, such as "TFC Glider"
+
+#### Property: USE - required
+
+One of the following strings that describes the type of the procedure. This is one of the following strings 
+
+* **ARR** - Arrival route
+
+* **DEP** - Departure route
+
+* **HLD** - Holding pattern
+
+* **TFC** - Traffic circuit
+
+* **TRA** - Transit route
 
 #### Property: TYP - required
 
