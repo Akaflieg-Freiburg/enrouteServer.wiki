@@ -1,5 +1,11 @@
 **Enroute** uses standard GeoJSON files to encode geographic maps containing aeronautical information. This text describes the files in more detail. A check for compliance is implemented in the class "Waypoint".
 
+# Map Information
+
+The **FeatureCollection** of the GeoJSON file contains an additional entry, called "info". This is a semicolon-separated list of strings that describe the origin of the map data.
+
+# Features of the GeoJSON file
+
 There are three properties contained in every feature of the GeoJSON file:
 
 * **TYP** - Describes the main type of the feature. 
