@@ -2,7 +2,7 @@
 
 # Map Information
 
-The **FeatureCollection** of the GeoJSON file contains an additional entry, called "info". This is a semicolon-separated list of strings that describe the origin of the map data.
+The **FeatureCollection** of the GeoJSON file contains an additional optional entry, called "info". This is a semicolon-separated list of strings that describe the origin of the map data. Even if the entry exists, the string might be empty.
 
 # Features of the GeoJSON file
 
