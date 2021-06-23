@@ -140,6 +140,8 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **FIS** - Flight Information Service Sector
 
+* **GLD** - Gliding Sectors
+
 * **NRA** - Nature reserve area
 
 * **P** - Prohibited area
