@@ -14,6 +14,8 @@ The top-level object in maps.json is a dictionary with the following entries.
 
 - **maps** - an array of dictionaries, one for every available map. These "map objects" are described below.
 
+- **whatsNew** - a string with an English message that informs the user about changes in map covering, …
+
 #### The Map Objects
 
 These are standard JSON dictionaries with the following entries.
