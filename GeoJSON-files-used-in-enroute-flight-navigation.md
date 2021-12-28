@@ -40,7 +40,7 @@ Type of the airfield. This is exactly one of the following strings.
 
 * **AD-GRASS** - Civil or civil/military airfield or airport, without paved runway
 
-* **AD-GRASS** - Civil or civil/military airfield or airport, with paved runway
+* **AD-PAVED** - Civil or civil/military airfield or airport, with paved runway
 
 * **AD-INOP** - Abandoned airfield
 
