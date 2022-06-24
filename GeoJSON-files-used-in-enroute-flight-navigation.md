@@ -270,6 +270,10 @@ A code name of the waypoint, such as "EDDE-S1".  The **enroute** app uses this p
 
 A string that describes an associated frequency, such as "EDDE - TWR 121.150 MHz".
 
+#### Property: ELE - optional
+
+Elevation of the waypoint, in meters over sea level.
+
 #### Property: ICA - optional
 
 A string with the ICAO code of an associated airfield, such as "EDDE".
