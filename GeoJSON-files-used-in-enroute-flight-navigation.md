@@ -152,6 +152,8 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **TMZ** - Transponder mandatory zone
 
+* **SUA** - Special Use Airspace
+
 #### Property: ID - required
 
 Free-text string with the identifier of the item, as found in the openAIP database.
