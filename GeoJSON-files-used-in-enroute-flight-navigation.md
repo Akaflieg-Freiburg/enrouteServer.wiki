@@ -128,6 +128,8 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **A** - Airspace class A
 
+* **ATZ** - Aerodrome Traffic Zone
+
 * **B** - Airspace class B
 
 * **CTR** - Control zone
@@ -137,6 +139,8 @@ Category of the airspace. This is exactly one of the following strings.
 * **D** - Airspace class D
 
 * **DNG** - Danger area, except parachute jumping exercise zones (for these, see **PJE** below)
+
+* **FIR** - Flight Information Region
 
 * **FIS** - Flight Information Service Sector
 
