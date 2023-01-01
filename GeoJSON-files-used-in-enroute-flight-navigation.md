@@ -292,6 +292,10 @@ Internal ID of the waypoint in the AIXM database. This is a string such as "7295
 
 Name of the waypoint, such as "ERFURT-WEIMAR (SIERRA1)".  The **enroute** app uses this property for the title of the waypoint description dialog.
 
+#### Property: NOT - optional
+
+Notes attached to the waypoint.
+
 #### Property: SCO - required for CAT == MRP and CAT == RP
 
 Short description of the waypoint, such as "S1".  The **enroute** app uses this property for the display name of the point on the moving map.
