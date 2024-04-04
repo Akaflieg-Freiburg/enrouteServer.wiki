@@ -140,6 +140,8 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **DNG** - Danger area, except parachute jumping exercise zones (for these, see **PJE** below)
 
+* **E** - Airspace class E
+
 * **FIR** - Flight Information Region
 
 * **FIS** - Flight Information Service Sector
