@@ -142,9 +142,13 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **E** - Airspace class E
 
+* **F** - Airspace class F
+
 * **FIR** - Flight Information Region
 
 * **FIS** - Flight Information Service Sector
+
+* **G** - Airspace class G
 
 * **GLD** - Gliding Sectors
 
