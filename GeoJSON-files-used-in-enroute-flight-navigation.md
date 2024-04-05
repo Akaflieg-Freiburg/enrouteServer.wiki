@@ -156,6 +156,10 @@ Category of the airspace. This is exactly one of the following strings.
 
 * **R** - Restricted area
 
+* **TIA** - Terminal information area
+
+* **TIZ** - Terminal information zone
+
 * **TMZ** - Transponder mandatory zone
 
 * **SUA** - Special Use Airspace
