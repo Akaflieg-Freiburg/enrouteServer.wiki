@@ -18,9 +18,9 @@ There are three properties contained in every feature of the GeoJSON file:
   
   - **PRC** - Procedures. This includes traffic circuits, holding patterns in control zones, are arrival/departure procedures for control zones
   
-  - **WP** - Waypoints. This includes (mandatory) reporting point and generic user-defined waypoints.
+  - **WP** - Waypoints. This includes (mandatory) reporting points and generic user-defined waypoints.
   
-  All features of the same **TYP** have the same geometry, and the same list of optional and required properties. The **TYP**s are further subdivided into categories, as described below.  
+  All features of the same **TYP** have the same geometry and the same list of optional and required properties. The **TYP**s are further subdivided into categories, as described below.  
 
 * **CAT** - A string that describes the category of the feature, for instance as **AD-GLD** (=glider site) or **CTR** (=control zone). The possible values of **CAT** are described below for every value of **TYP**.
 
@@ -30,7 +30,7 @@ The types are described below in more detail.
 
 ## TYP AD: Airfields
 
-Airfields are GeoJSON features whose the geometry is always a point. The airspace is described by the properties listed below.
+Airfields are GeoJSON features whose geometry is always a point. The airspace is described by the properties listed below.
 
 #### Property: CAT - required
 
@@ -38,7 +38,7 @@ Type of the airfield. This is exactly one of the following strings.
 
 * **AD** - Civil or civil/military airfield or airport, without information about runways
 
-* **AD-GRASS** - Civil or civil/military airfield or airport, without paved runway
+* **AD-GRASS** - Civil or civil/military airfield or airport, without a paved runway
 
 * **AD-PAVED** - Civil or civil/military airfield or airport, with paved runway
 
@@ -48,7 +48,7 @@ Type of the airfield. This is exactly one of the following strings.
 
 * **AD-MIL** - Military airfield or airport, without information about runways
 
-* **AD-MIL-GRASS** - Military airfield, without paved runway
+* **AD-MIL-GRASS** - Military airfield, without a paved runway
 
 * **AD-MIL-PAVED** - Military airfield, with paved runway
 
@@ -76,7 +76,7 @@ A typical entry reads "TWR 121.150 MHz\nGROUND 121.750 MHz\nAPRON 121.900 MHz"
 
 #### Property: ELE - required
 
-Elevation of the airfield as a number, in meters above main sea level
+Elevation of the airfield as a number, in meters above the main sea level
 
 #### Property: INF - optional
 
@@ -88,7 +88,7 @@ Name of the airfield. A typical entry reads "ERFURT-WEIMAR"
 
 #### Property: NAV - optional
 
-Navigation frequencies pertaining to the airfield, such as ILS frequences. Frequencies are separated by newline characters. A typical entry reads "ATIS 133.450 MHz"
+Navigation frequencies of the airfield, such as ILS frequencies. Frequencies are separated by newline characters. A typical entry reads "ATIS 133.450 MHz"
 
 #### Property: ORI - optional
 
@@ -96,7 +96,7 @@ Orientation of the most important runway, as a number between 0 and 360. Paved r
 
 #### Property: OTH - optional
 
-Navigation frequencies pertaining to the airfield, such as frequences that can be used to switch on the lights or frequencies for nearby airspaces. Frequencies are separated by newline characters.
+Navigation frequencies of the airfield, such as frequencies that can be used to switch on the lights or frequencies for nearby airspaces. Frequencies are separated by newline characters.
 
 #### Property: RWY - optional
 
@@ -178,7 +178,7 @@ Free-text string with the name of the airspace
 
 #### Property: TOP - required
 
-Upper boundary of the airspace, specified as a string in the form described under "Property BOT".
+The upper boundary of the airspace is specified as a string in the form described under "Property BOT".
 
 #### Property: TYP - required
 
@@ -186,11 +186,11 @@ Constant string "AS".
 
 ## TYP NAV: NavAids
 
-NavAids are GeoJSON features whose the geometry is always a point. The navaid is described by the properties listed below.
+NavAids are GeoJSON features whose geometry is always a point. The navaid is described by the properties listed below.
 
 #### Property: CAT - required
 
-One of the following strings that describes the category of the navaid. 
+One of the following strings describes the category of the navaid. 
 
 * **NDB**
 
@@ -208,7 +208,7 @@ One of the following strings that describes the category of the navaid.
 
 #### Property: COD - required
 
-Code name of the navaid, such as "KRH"
+The code name of the navaid, such as "KRH"
 
 #### Property: ELE - optional
 
@@ -220,7 +220,7 @@ Full-text name of the navaid, such as "Karlsruhe"
 
 #### Property: NAV - required
 
-Radio frequency of the navaid, as a string of the form "341.0 kHz", "113.60 MHz" or "113.60 MHz • 83X".
+Radiofrequency of the navaid, as a string of the form "341.0 kHz", "113.60 MHz" or "113.60 MHz • 83X".
 
 #### Property: MOR - required
 
@@ -232,7 +232,7 @@ Constant string "NAV"
 
 ## TYP PRC: Procedures
 
-Procedures are GeoJSON features whose the geometry is always a line. The airspace is described by the properties listed below.
+Procedures are GeoJSON features whose geometry is always a line. The airspace is described by the properties listed below.
 
 #### Property: CAT - required
 
@@ -240,7 +240,7 @@ Constant string "PRC"
 
 #### Property: GAC - optional
 
-Guess if the procedure is meant for standard aircraft, or for Glider/UL/Helicopters. This is "blue" for standard aircraft and "red" for the others.
+Guess if the procedure is meant for standard aircraft or Glider/UL/Helicopters. This is "blue" for standard aircraft and "red" for the others.
 
 #### Property: NAM - optional
 
@@ -248,7 +248,7 @@ Name of the procedure, such as "TFC Glider"
 
 #### Property: USE - required
 
-One of the following strings that describes the type of the procedure. This is one of the following strings 
+One of the following strings describes the type of the procedure. This is one of the following strings 
 
 * **ARR** - Arrival route
 
@@ -266,13 +266,15 @@ Constant string "PRC"
 
 ## TYP WP: Waypoints
 
-Waypoints are GeoJSON features whose the geometry is always a point. The airspace is described by the properties listed below.
+Waypoints are GeoJSON features whose geometry is always a point. The airspace is described by the properties listed below.
 
 #### Property: CAT - required
 
-One of the following strings that describes the category of the waypoint.
+One of the following strings describes the category of the waypoint.
 
 * **MRP** - Mandatory reporting point
+
+* **NOTAM** - Location of a NOTAM
 
 * **RP** - Reporting point
 
