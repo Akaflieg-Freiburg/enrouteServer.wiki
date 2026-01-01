@@ -176,6 +176,10 @@ Free-text string with the identifier of the item, as found in the openAIP databa
 
 Free-text string with the name of the airspace
 
+#### Property: SBO - required
+
+Number that describes the lower boundary of the airspace in feet, under the simplifying assumption that GND = 0 feet, and that we are operating in the ICAO standard atmosphere. This datum is used by **Enroute Flight Navigation**, to decide which airspace to show/hide if an airspace altitude limit is set by the user.
+
 #### Property: TOP - required
 
 The upper boundary of the airspace is specified as a string in the form described under "Property BOT".
