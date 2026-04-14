@@ -106,6 +106,10 @@ Description of all operational runways. Runways are separated by newline charact
 
 Always "AD"
 
+#### Property: VAR - optional
+
+Magnetic variation, as a number in the range 0-360°.
+
 ## TYP AS: Airspaces
 
 Airspaces are GeoJSON features whose the geometry is always a polygon. The airspace is described by the properties listed below.
@@ -234,6 +238,10 @@ Morse code of the station.
 
 Constant string "NAV"
 
+#### Property: VAR - optional
+
+Magnetic variation, as a number in the range 0-360°.
+
 ## TYP PRC: Procedures
 
 Procedures are GeoJSON features whose geometry is always a line. The airspace is described by the properties listed below.
@@ -318,4 +326,8 @@ Short description of the waypoint, such as "S1".  The **enroute** app uses this 
 
 #### Property: TYP - required
 
-Constand string "WP"
+Constant string "WP"
+
+#### Property: VAR - optional
+
+Magnetic variation, as a number in the range 0-360°.
