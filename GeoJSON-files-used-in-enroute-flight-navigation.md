@@ -126,6 +126,12 @@ Lower boundary of the airspace, specified as a string in one of the following fo
 
 * **FL 130** - flight level 130
 
+Some airspaces have a lower boundary of the form "FL 115, but not below 3000 ft above ground". In that case, BOT holds the primary limit ("FL 115"), and the optional property BMN holds the secondary one.
+
+#### Property: BMN - optional
+
+Minimum for the lower boundary of the airspace, specified as a string in the form described under "Property BOT". If present, the effective lower boundary is the higher of BOT and BMN. Example: BOT = "FL 115" and BMN = "3000 AGL" means "FL 115, but at least 3000 ft above ground". Apps that do not know this property may ignore it; the primary limit in BOT remains valid on its own.
+
 #### Property: CAT - required
 
 Category of the airspace. This is exactly one of the following strings.
@@ -183,6 +189,10 @@ Free-text string with the name of the airspace
 #### Property: SBO - required
 
 Number that describes the lower boundary of the airspace in feet, under the simplifying assumption that GND = 0 feet, and that we are operating in the ICAO standard atmosphere. This datum is used by **Enroute Flight Navigation**, to decide which airspace to show/hide if an airspace altitude limit is set by the user.
+
+#### Property: TMX - optional
+
+Maximum for the upper boundary of the airspace, specified as a string in the form described under "Property BOT". If present, the effective upper boundary is the lower of TOP and TMX. Example: TOP = "1000 AGL" and TMX = "1650" means "1000 ft above ground, but at most 1650 ft above sea level". Apps that do not know this property may ignore it; the primary limit in TOP remains valid on its own.
 
 #### Property: TOP - required
 
